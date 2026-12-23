@@ -4,9 +4,9 @@
  
   <!-- knock code pictures 敲代码的图片 -->
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://cdn.jsdelivr.net/gh/LHNB521/LHNB521/assets/images/coding.gif" />
-    <source media="(prefers-color-scheme: light)" srcset="https://cdn.jsdelivr.net/gh/LHNB521/LHNB521/assets/images/developer.svg" height="225px" />
-    <img src="https://cdn.jsdelivr.net/gh/LHNB521/LHNB521/assets/images/coding.gif" />
+    <source media="(prefers-color-scheme: dark)" srcset="https://cdn.jsdelivr.net/gh/leeheav/leeheav/assets/images/coding.gif" />
+    <source media="(prefers-color-scheme: light)" srcset="https://cdn.jsdelivr.net/gh/leeheav/leeheav/assets/images/developer.svg" height="225px" />
+    <img src="https://cdn.jsdelivr.net/gh/leeheav/leeheav/assets/images/coding.gif" />
   </picture>
 
   <!-- for beauty 留个空行好看点 -->
@@ -17,27 +17,23 @@
     <a href="linecode.top" target="_blank"><img src="https://img.shields.io/badge/Website-个人网站-rgb(170, 220, 245)" /></a>&emsp;
     <a href="https://www.yuque.com/lhao" target="_blank"><img src="https://img.shields.io/badge/Yuque-语雀-rgb(49, 204, 121)" /></a>&emsp;
     <!-- visitor -->
-    <img src="https://komarev.com/ghpvc/?username=LHNB521&label=Views&color=0e75b6&style=flat" alt="访问量统计" />&emsp;
+    <img src="https://komarev.com/ghpvc/?username=leeheav&label=Views&color=0e75b6&style=flat" alt="访问量统计" />&emsp;
   </div>
 
   <!-- 活跃贪吃蛇 -->
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/LHNB521/LHNB521/output/github-contribution-grid-snake-dark.svg">
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/LHNB521/LHNB521/output/github-contribution-grid-snake.svg">
-    <img alt="github contribution grid snake animation" src="https://raw.githubusercontent.com/LHNB521/LHNB521/output/github-contribution-grid-snake.svg">
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/leeheav/leeheav/output/github-contribution-grid-snake-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/leeheav/leeheav/output/github-contribution-grid-snake.svg">
+    <img alt="github contribution grid snake animation" src="https://raw.githubusercontent.com/leeheav/leeheav/output/github-contribution-grid-snake.svg">
   </picture>
 
   <!-- 个人信息统计 -->
-  | [![Anurag's GitHub stats](https://github-readme-stats.vercel.app/api?username=LHNB521&hide=contribs,issues&show_icons=trueshow_icons=true&theme=radical)](https://github.com/LHNB521) | [![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=LHNB521&theme=radical&layout=compact)](https://github.com/LHNB521) |
+  | [![Anurag's GitHub stats](https://github-readme-stats.vercel.app/api?username=leeheav&hide=contribs,issues&show_icons=true&theme=radical)](https://github.com/leeheav) | [![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=leeheav&theme=radical&layout=compact)](https://github.com/leeheav) |
   | ------------- | ------------- |
 
 
-  <!-- 活跃折线图 -->
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-activity-graph.vercel.app/graph?username=LHNB521&theme=xcode&bg_color=FF000000&hide_border=true" />
-    <source media="(prefers-color-scheme: light)" srcset="https://github-readme-activity-graph.vercel.app/graph?username=LHNB521&theme=xcode&bg_color=FF000000&color=000000&hide_border=true" />
-    <img src="https://github-readme-activity-graph.vercel.app/graph?username=LHNB521&theme=xcode&bg_color=FF000000&hide_border=true" />
-  </picture>
+  <!-- 活跃概览（原 activity-graph 公共服务已下线，改用 github-profile-summary-cards） -->
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=leeheav&theme=radical" />
 
   <div>&nbsp;</div>
 
@@ -54,7 +50,7 @@
 <tr><td>
 
 ### 🤺 About Me
-<img align="right" width="88" src="https://cdn.jsdelivr.net/gh/LHNB521/LHNB521/assets/images/computer.png" />
+<img align="right" width="88" src="https://cdn.jsdelivr.net/gh/leeheav/leeheav/assets/images/computer.png" />
 
 **我是[长江小浩](https://yuque.com/lhao)是一名前端开发工程师**
 
@@ -75,18 +71,18 @@
 
 <!-- github-readme-streak-stats 连续提交代码天数记录 -->
 <div align="center">
-    <img align="left" width="150" src="https://cdn.jsdelivr.net/gh/LHNB521/LHNB521/assets/images/left.png" />
+    <img align="left" width="150" src="https://cdn.jsdelivr.net/gh/leeheav/leeheav/assets/images/left.png" />
     <picture>
-      <source aligh="center" media="(prefers-color-scheme: dark)" srcset="https://github-readme-streak-stats.herokuapp.com/?user=LHNB521&theme=dark&hide_border=true" />
-      <source aligh="center" media="(prefers-color-scheme: light)" srcset="https://github-readme-streak-stats.herokuapp.com/?user=LHNB521&theme=light&hide_border=true" />
-      <img aligh="center" src="https://github-readme-streak-stats.herokuapp.com/?user=LHNB521&theme=dark&hide_border=true" />
+      <source aligh="center" media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com/?user=leeheav&theme=dark&hide_border=true" />
+      <source aligh="center" media="(prefers-color-scheme: light)" srcset="https://streak-stats.demolab.com/?user=leeheav&theme=light&hide_border=true" />
+      <img aligh="center" src="https://streak-stats.demolab.com/?user=leeheav&theme=dark&hide_border=true" />
     </picture>
-    <img align="right" width="150"  src="https://cdn.jsdelivr.net/gh/LHNB521/LHNB521/assets/images/right.png" />
+    <img align="right" width="150"  src="https://cdn.jsdelivr.net/gh/leeheav/leeheav/assets/images/right.png" />
     <div>&nbsp;</div>
     <!-- metrics -->
-    <!-- <img width="150" src="https://cdn.jsdelivr.net/gh/LHNB521/LHNB521/assets/images/cxyduck.gif"/> -->
+    <!-- <img width="150" src="https://cdn.jsdelivr.net/gh/leeheav/leeheav/assets/images/cxyduck.gif"/> -->
     <img src="/github-metrics.svg">
-    <!-- <img width="150" src="https://cdn.jsdelivr.net/gh/LHNB521/LHNB521/assets/images/cxyduck.gif"> -->
+    <!-- <img width="150" src="https://cdn.jsdelivr.net/gh/leeheav/leeheav/assets/images/cxyduck.gif"> -->
 </div>
 
 ### 🧰 Tools:
@@ -100,14 +96,8 @@
 </div>
 
 <div align="center">
-  <!-- svg动图 -->
-  <img src="https://techstack-generator.vercel.app/js-icon.svg" alt="icon" width="65" style="width: 65px; height: 65px; margin-right:35px; margin-bottom: 0px;" />
-  <img src="https://techstack-generator.vercel.app/nginx-icon.svg" alt="icon" width="65" style="width: 65px; height: 65px; margin-right: 35px; margin-bottom: 0px;" />
-  <img src="https://techstack-generator.vercel.app/webpack-icon.svg" alt="icon" width="65" style="width: 65px; height: 65px; margin-right: 35px; margin-bottom: 0px;" />
-  <img src="https://techstack-generator.vercel.app/eslint-icon.svg" alt="icon" width="65" style="width: 65px; height: 65px; margin-right: 35px; margin-bottom: 0px;" />
-
-  <!-- svg静态图 -->
-  <img src="https://skillicons.dev/icons?i=git,postman,webstorm,linux,ubuntu,gmail"/>
+  <!-- svg静态图（原 techstack-generator 服务已下线，图标统一改用 skillicons） -->
+  <img src="https://skillicons.dev/icons?i=js,nginx,webpack,eslint,git,postman,webstorm,linux,ubuntu,gmail"/>
 </div>
 
 <!-- Gif -->
@@ -123,13 +113,13 @@
 
 <!-- profile-3d-contrib 3D 贡献图-->
 <!-- <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://cdn.jsdelivr.net/gh/LHNB521/LHNB521/profile-3d-contrib/profile-night-rainbow.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="https://cdn.jsdelivr.net/gh/LHNB521/LHNB521/profile-3d-contrib/profile-gitblock.svg" />
-  <img src="https://cdn.jsdelivr.net/gh/LHNB521/LHNB521/profile-3d-contrib/profile-night-rainbow.svg" />
+  <source media="(prefers-color-scheme: dark)" srcset="https://cdn.jsdelivr.net/gh/leeheav/leeheav/profile-3d-contrib/profile-night-rainbow.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="https://cdn.jsdelivr.net/gh/leeheav/leeheav/profile-3d-contrib/profile-gitblock.svg" />
+  <img src="https://cdn.jsdelivr.net/gh/leeheav/leeheav/profile-3d-contrib/profile-night-rainbow.svg" />
 </picture> -->
 
 
 <!-- <div align="center">
-  <img src="https://cdn.jsdelivr.net/gh/LHNB521/LHNB521/assets/images/icon.png" />
+  <img src="https://cdn.jsdelivr.net/gh/leeheav/leeheav/assets/images/icon.png" />
 </div> -->
 
